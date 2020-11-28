@@ -58,7 +58,7 @@ I tried to reproduce her first graph, but wasn't able to. From her X-axis labels
 
 It is much easier to compare different years if you display them overlayed on the chart instead of having one big long line chart that you have to scan back and forth. Here are line charts for each of the top 7 causes of death, along with COVID, for January to early October 2020. The blue lines are the deaths in 2020. The grey lines are the number of weekly deaths from previous years. 
 
-![](/images/weekly_deaths_by_top_causes.png)
+![](images/weekly_deaths_by_top_causes.png)
 
 Some things to note
 * Deaths for most of these causes has a large spike in March and then a decline through April/May. Even then, for many of them the levels in April/May are still well above any of the previous 5 years.
