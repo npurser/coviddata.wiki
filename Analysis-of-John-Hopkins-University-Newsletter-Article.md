@@ -122,7 +122,7 @@ Again, the data does not say this. The crude number of total deaths by all cause
 
 The author has cherry-picked a handful of narrow data points that are true and uses them to suggest that the number of deaths have not materially changed this year and to imply that increases from COVID have been offset by decreases in other causes of death. This is simply not true, and even a basic look at the author's data shows that both overall deaths and deaths from medical causes other than COVID have been significantly higher than the previous 5 years.
 
-#Additional Information
+# Additional Information
 
 As part of my research I found that the CDC publishes a number of dashboards that show comparisons of deaths this year vs expected levels based on previous years. This include breaking it down by state, age, cause of death and various other factors. It is easy to play around and by drilling into specific states I was able to easily see how the numbers of excess deaths correlated with known COVID outbreaks (for example, New York in the spring, Florida and Texas in the summer).
 
