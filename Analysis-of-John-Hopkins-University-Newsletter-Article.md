@@ -54,11 +54,17 @@ _cause during that period in 2020 to 2018, she noticed that instead of the expec
 _was a significant decrease in deaths due to heart disease. Even more surprising, as seen in the graph below, this sudden_
 _decline in deaths is observed for all other causes._
 
+She included this chart
+![](images/weekly_deaths_screenshot.png)
+
 I tried to reproduce her first graph, but wasn't able to. From her X-axis labels I think she combined 3 weeks of data into one. I believe what she is showing though is that the number of deaths from other causes decreased through April and May compared. I can reproduce this, deaths from various causes did decrease from their peaks in March and early April. She says that she saw a sudden decline in deaths observed for all non-COVID causes, what she neglects to mention is that many of those causes had a dramatic increase in March and even in April/May many of them were well above the number of expected deaths from the previous 5 years.
 
-It is much easier to compare different years if you display them overlayed on the chart instead of having one big long line chart that you have to scan back and forth. Here are line charts for each of the top 7 causes of death, along with COVID, for January to early October 2020. The blue lines are the deaths in 2020. The grey lines are the number of weekly deaths from previous years. 
+It is much easier to compare different years if you display them overlayed on the chart instead of having one big long line chart that you have to scan back and forth. Here are line charts for each of the top 8 causes of death (at least the ones they included in the dataset) for January to early October 2020. The blue lines are the deaths in 2020. The grey lines are the number of weekly deaths from previous years. 
 
-![](images/weekly_deaths_by_top_causes.png)
+![](images/weekly_cause.png)
+![](images/weekly_cause2.png)
+![](images/weekly_cause3.png)
+![](images/weekly_cause4.png)
 
 Some things to note
 * Deaths for most of these causes has a large spike in March and then a decline through April/May. Even then, for many of them the levels in April/May are still well above any of the previous 5 years.
