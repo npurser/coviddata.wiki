@@ -62,4 +62,4 @@ Some things to note
 * Deaths for most of these causes has a large spike in March and then a decline through April/May. Even then, for many of them the levels in April/May are still well above any of the previous 5 years.
 * The exceptions are cancer (appears unaffected by COVID) and Chronic Lower Respiratory (lower than usual, a good chance some of these are being diagnosed as COVID).
 
-
+The author then goes on to show differences in deaths from various causes for 3 weeks in April. I spot checked several of these and believe they are accurate. It also matches what I showed in the trend lines above where many causes of death are decreasing from their March peak. 
