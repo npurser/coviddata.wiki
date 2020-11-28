@@ -8,7 +8,7 @@ The fact checking article didn't really look at the author's data itself to see 
 # Personal Background
 I have no personal background in medicine or epidemiology or anything of the sort. I'm a programmer who has always been interested in data. I have been interested in the All Cause mortality numbers (the Total Number of Deaths) throughout COVID19 because it seems like the measure least likely to be affected by inaccuracies in how causes of death are attributed and I believe will ultimately be how the severity of the disease will be judged years down the road.
 
-#Analysis
+# Analysis
 
 ## Deaths by Age Group
 The first section of the article has a graph that shows the proportion of deaths for various ages groups. It is based on the data from the 2nd table on [this CDC page](https://www.cdc.gov/nchs/nvss/vsrr/covid_weekly/index.htm). They only provided data for this year and I wasn't able to find similar data for previous years to compare against.
@@ -62,4 +62,42 @@ Some things to note
 * Deaths for most of these causes has a large spike in March and then a decline through April/May. Even then, for many of them the levels in April/May are still well above any of the previous 5 years.
 * The exceptions are cancer (appears unaffected by COVID) and Chronic Lower Respiratory (lower than usual, a good chance some of these are being diagnosed as COVID).
 
-The author then goes on to show differences in deaths from various causes for 3 weeks in April. I spot checked several of these and believe they are accurate. It also matches what I showed in the trend lines above where many causes of death are decreasing from their March peak. 
+The author then says 
+_This trend is completely contrary to the pattern observed in all previous years. Interestingly, as depicted in the table below,
+the total decrease in deaths by other causes almost exactly equals the increase in deaths by COVID-19. This suggests,
+according to Briand, that the COVID-19 death toll is misleading. Briand believes that deaths due to heart diseases, respiratory
+diseases, influenza and pneumonia may instead be recategorized as being due to COVID-19._
+
+I spot checked the data in the table, which shows week over week changes in deaths from various causes for 3 weeks in April. I believe she is correct on these. It also matches what I showed in the trend lines above where many causes of death are decreasing from their March/early April peak. She also notes that the decrease week over week lines up closely with an increase week over week of COVID deaths. She also seems to be correct there, COVID deaths continued to increase for a week or two in April after the other causes of death started to fall. She very well may be correct that other causes of death began to be diagnosed as COVID during mid April. It is important to note that all of those other causes of death were still well above the levels from previous years even when decreasing week over week in 2020.
+
+The author then makes the following conclusions
+
+_"All of this points to no evidence that COVID-19 created any excess deaths. Total death numbers are not above normal death_
+_numbers. We found no evidence to the contrary," Briand concluded._
+_In an interview with The News-Letter, Briand addressed the question of whether COVID-19 deaths can be called misleading_
+_since the infection might have exacerbated and even led to deaths by other underlying diseases._
+_"If [the COVID-19 death toll] was not misleading at all, what we should have observed is an increased number of heart attacks_
+_and increased COVID-19 numbers. But a decreased number of heart attacks and all the other death causes doesn't give us a_
+_choice but to point to some misclassification," Briand replied._
+_In other words, the effect of COVID-19 on deaths in the U.S. is considered problematic only when it increases the total
+number of deaths or the true death burden by a significant amount in addition to the expected deaths by other causes. Since
+the crude number of total deaths by all causes before and after COVID-19 has stayed the same, one can hardly say, in Briand's
+view, that COVID-19 deaths are concerning._
+
+This is where the author really starts to make conclusions that aren't supported by the data. In fact, even a basic review of the exact data files she is using very clearly contradict what she is claiming.
+
+Claim #1 - Total death numbers are not above normal death numbers. We found no evidence to the contrary.
+
+If you look at Total Deaths in the very data files that the author was using, it very clearly shows a large increase in total deaths compared to previous years for each week starting in March.
+
+Claim #2 - What we should have observed is an increased number of heart attacks and increased COVID-19 numbers. But a decreased number of heart attacks and all other death causes doesn't give us a choice but to point to some misclassification.
+
+Again, the data file shows exactly what she says we should have observed, an increased number of heart attacks coinciding at the same time we saw an increase in COVID deaths.
+
+Claim #3 - Since the crude number of total deaths by all causes before and after COVID-19 has stayed the same, one can hardly say, in Briand's
+view, that COVID-19 deaths are concerning.
+
+The data does not support this at all. The crude number of total deaths by all causes before and after COVID-19 spiked significantly in March and have remained well levels from previous years since then.
+
+
+
