@@ -100,19 +100,19 @@ view, that COVID-19 deaths are concerning._
 
 This is where the author really starts to make conclusions that aren't supported by the data. Even a basic review of the exact data files she is using very obviously contradict what she is claiming.
 
-**Claim #1** - Total death numbers are not above normal death numbers. We found no evidence to the contrary.
+**Paper's Claim #1** - _Total death numbers are not above normal death numbers. We found no evidence to the contrary._
 
 If you look at All Causes/Total Deaths in the very data files that the author was using, it very clearly shows a large increase in total deaths compared to previous years for each week starting in March. In fact, in her Youtube video she includes the All Cause deaths on her trendline which shows large bumps above historical levels, but she excluded it from the article. Here is a chart created from her data of the All Cause deaths, the blue line is 2020, the grey lines are the lines for the each of the years between 2015 and 2019.
 
 ![](images/weekly_all_cause_deaths.png)
 
-**Claim #2** - What we should have observed is an increased number of heart attacks and increased COVID-19 numbers. But a decreased number of heart attacks and all other death causes doesn't give us a choice but to point to some misclassification.
+**Paper's Claim #2** - _What we should have observed is an increased number of heart attacks and increased COVID-19 numbers. But a decreased number of heart attacks and all other death causes doesn't give us a choice but to point to some misclassification._
 
 When you look at her data file it shows exactly what she says we should have observed, an increased number of heart attack deaths above expected historical levels around the times we saw an increase in COVID deaths.
 
 ![](images/covid_and_heart_disease.png)
 
-**Claim #3** - Since the crude number of total deaths by all causes before and after COVID-19 has stayed the same, one can hardly say, in Briand's view, that COVID-19 deaths are concerning.
+**Paper's Claim #3** - _Since the crude number of total deaths by all causes before and after COVID-19 has stayed the same, one can hardly say, in Briand's view, that COVID-19 deaths are concerning._
 
 Again, the data does not say this. The crude number of total deaths by all causes before and after COVID-19 spiked significantly in March and have remained well above levels from previous years since then. Up through the week ending October 17th, more than 300 thousand people have died this year than by that same point last year. Even excluding the ~200 thousand deaths attributed to COVID that is still more than 100 thousand people than had died by that point last year. That is a significantly larger difference than any of the previous years.
 
