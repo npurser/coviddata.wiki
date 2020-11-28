@@ -14,10 +14,10 @@ I have no personal background in medicine or epidemiology or anything of the sor
 The first section of the article has a graph that shows the proportion of deaths for various ages groups. It is based on the data from the 2nd table on [this CDC page](https://www.cdc.gov/nchs/nvss/vsrr/covid_weekly/index.htm). They only provided data for this year and I wasn't able to find similar data for previous years to compare against.
 
 The article says
-`Surprisingly, the deaths of older people stayed the same before and after COVID-19. Since COVID-19 mainly affects the
-elderly, experts expected an increase in the percentage of deaths in older age groups. However, this increase is not seen
-from the CDC data. In fact, the percentages of deaths among all age groups remain relatively the same.
+_Surprisingly, the deaths of older people stayed the same before and after COVID-19. Since COVID-19 mainly affects the_
+_elderly, experts expected an increase in the percentage of deaths in older age groups. However, this increase is not seen_
+_from the CDC data. In fact, the percentages of deaths among all age groups remain relatively the same._
 
-"The reason we have a higher number of reported COVID-19 deaths among older individuals than younger individuals is
-simply because every day in the U.S. older individuals die in higher numbers than younger individuals," Briand said.`
+_"The reason we have a higher number of reported COVID-19 deaths among older individuals than younger individuals is_
+_simply because every day in the U.S. older individuals die in higher numbers than younger individuals," Briand said._
 
