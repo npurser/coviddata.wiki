@@ -36,7 +36,7 @@ The conclusions here aren't supported by the data. The numbers of deaths by diff
 One other interesting thing I found is that the CDC actually [publishes a dashboard](https://public.tableau.com/views/COVID_excess_mort_withcauses_11252020/WeeklyNumberByAge?:embed=y&:jsdebug=y&:toolbar=n&:tabs=n&:display_count=n&:origin=viz_share_link) comparing the number of deaths by age group to the same data from 2015-2019. It shows notable increases in death for every age group other than the under 25 age group.
 
 Here is a screenshot of the CDC dashboard
-![](excess_deaths_by_age.png)
+![](images/excess_deaths_by_age.png)
 
 ## Causes of Death
 The next topic is the causes of death, the source data the author used for this is 
