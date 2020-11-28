@@ -3,10 +3,10 @@ There was a an article published in the John Hopkins University Newsletter by Ge
 
 [This link](https://leadstories.com/hoax-alert/2020/11/fact-check-covid19-deaths-not-overblown-johns-hopkins-student-paper-not-censored.html) also has references to various other pieces of information including the editor letter from when they took the article offline 
 
-The fact checking article didn't really look at the author's data itself to see if it supported the claims. The author also has a [Youtube video](https://youtu.be/3TKJN61aflI) where she goes over much of the same data as the article and includes links to the CDC data she used for her analysis. I have pulled down the same data and want to talk through her article to see what is true and what is deceiving.
+The fact checking article didn't really look at the author's data itself to see if it supported the claims. The author has a [Youtube video](https://youtu.be/3TKJN61aflI) where she goes over much of the same data as the article and includes links to the CDC data she used for her analysis. I have pulled down the same data and will walk through her article to see what is true and what is deceiving.
 
 # Personal Background
-I have no personal background in medicine or epidemiology or anything of the sort. I'm a programmer who has always been interested in data. I have been interested in the All Cause mortality numbers (the Total Number of Deaths) throughout COVID19 because it seems like the measure least likely to be affected by inaccuracies in how causes of death are attributed and I believe will ultimately be how the severity of the disease will be judged years down the road.
+I have no personal background in medicine or epidemiology or anything of the sort. I'm a programmer who has always been interested in data. I have been specifically interested in the All Cause mortality numbers (the Total Number of Deaths) throughout COVID-19 because it seems like the measure least likely to be affected by inaccuracies in how causes of death are attributed and I believe will ultimately be how the severity of the disease will be judged years down the road.
 
 # Analysis
 
@@ -31,7 +31,7 @@ the percentage of deaths of older people, but it has also not increased the tota
 These data analyses suggest that in contrast to most people's assumptions, the number of deaths by COVID-19 is not
 alarming. In fact, it has relatively no effect on deaths in the United States._
 
-The conclusions here aren't supported by the data. The numbers of deaths by different age groups doesn't have anything to do with the total number of deaths. She says it has not increased the total number of deaths, but you can't tell that from this data. In fact, her 2nd dataset that we will review later specifically shows that is not accurate at all. Based on the data they are referencing, the statement "In fact, it has relatively no effect on deaths in the United States" seems very deceiving. It should have been something like "It has relatively no effect on the proportion of deaths by different age groups in the United States".
+The conclusions here aren't supported by the data. The numbers of deaths by different age groups doesn't have anything to do with the total number of deaths. She says it has not increased the total number of deaths, but you can't tell that from this data. In fact, her 2nd dataset that we will review later specifically shows that is not accurate at all. Based on the data they are referencing, the statement "In fact, it has relatively no effect on deaths in the United States" is deceiving. It should have been something like "It has relatively no effect on the proportion of deaths by different age groups in the United States".
 
 One other interesting thing I found is that the CDC actually [publishes a dashboard](https://public.tableau.com/views/COVID_excess_mort_withcauses_11252020/WeeklyNumberByAge?:embed=y&:jsdebug=y&:toolbar=n&:tabs=n&:display_count=n&:origin=viz_share_link) comparing the number of deaths by age to the same data from 2015-2019. It shows notable increases in death for every age group other than the under 25 age group.
 
@@ -84,7 +84,7 @@ number of deaths or the true death burden by a significant amount in addition to
 the crude number of total deaths by all causes before and after COVID-19 has stayed the same, one can hardly say, in Briand's
 view, that COVID-19 deaths are concerning._
 
-This is where the author really starts to make conclusions that aren't supported by the data. In fact, even a basic review of the exact data files she is using very clearly contradict what she is claiming.
+This is where the author really starts to make conclusions that aren't supported by the data. Even a basic review of the exact data files she is using very clearly contradict what she is claiming.
 
 Claim #1 - Total death numbers are not above normal death numbers. We found no evidence to the contrary.
 
@@ -97,7 +97,4 @@ Again, the data file shows exactly what she says we should have observed, an inc
 Claim #3 - Since the crude number of total deaths by all causes before and after COVID-19 has stayed the same, one can hardly say, in Briand's
 view, that COVID-19 deaths are concerning.
 
-The data does not support this at all. The crude number of total deaths by all causes before and after COVID-19 spiked significantly in March and have remained well levels from previous years since then.
-
-
-
+Again, the data does not support this at all. The crude number of total deaths by all causes before and after COVID-19 spiked significantly in March and have remained well above levels from previous years since then.
