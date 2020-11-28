@@ -78,7 +78,7 @@ diseases, influenza and pneumonia may instead be recategorized as being due to C
 
 She includes this table
 
-![](april_weeks_differences.png)
+![](images/april_weeks_differences.png)
 
 I spot checked the data in the table, which shows week over week changes in deaths from various causes for 3 weeks in April 2020. I believe she is correct on these. It also matches what I showed in the trend lines above where many causes of death are decreasing from their March/early April peak. She also notes that the decrease week over week lines up closely with an increase week over week of COVID deaths. She also seems to be correct there, COVID deaths continued to increase for a week or two in April after the other causes of death started to fall. She may be correct that other causes of death began to be diagnosed as COVID during mid April. I think it is important to note though that those other causes of death were still well above the levels from previous years, even though they were decreasing from their peaks in March/early April. I think there could be case made that many of these deaths were for people who had pre-existing conditions made worse by COVID and as time went on they started diagnosing the primary cause of death as COVID instead of the pre-existing condition. But we can't tell from this data.
 
@@ -98,21 +98,21 @@ view, that COVID-19 deaths are concerning._
 
 This is where the author really starts to make conclusions that aren't supported by the data. Even a basic review of the exact data files she is using very clearly contradict what she is claiming.
 
-Claim #1 - Total death numbers are not above normal death numbers. We found no evidence to the contrary.
+**Claim #1** - Total death numbers are not above normal death numbers. We found no evidence to the contrary.
 
 If you look at All Causes/Total Deaths in the very data files that the author was using (which she includes in her trended charts on her Youtube video but not on the article), it very clearly shows a large increase in total deaths compared to previous years for each week starting in March. The blue line is 2020, the grey lines are the lines for the each of the years between 2015 and 2019.
 
 ![](images/weekly_all_cause_deaths.png)
 
-Claim #2 - What we should have observed is an increased number of heart attacks and increased COVID-19 numbers. But a decreased number of heart attacks and all other death causes doesn't give us a choice but to point to some misclassification.
+**Claim #2** - What we should have observed is an increased number of heart attacks and increased COVID-19 numbers. But a decreased number of heart attacks and all other death causes doesn't give us a choice but to point to some misclassification.
 
 Again, the data file shows exactly what she says we should have observed, an increased number of heart attack deaths above expected historical levels around the times we saw an increase in COVID deaths.
 
 ![](images/covid_and_heart_disease.png)
 
-Claim #3 - Since the crude number of total deaths by all causes before and after COVID-19 has stayed the same, one can hardly say, in Briand's
+**Claim #3** - Since the crude number of total deaths by all causes before and after COVID-19 has stayed the same, one can hardly say, in Briand's
 view, that COVID-19 deaths are concerning.
 
 Again, the data does not support this at all. The crude number of total deaths by all causes before and after COVID-19 spiked significantly in March and have remained well above levels from previous years since then. Up through the week ending October 17th, more than 300 thousand people have died this year than by that same point last year. Even excluding the ~200K deaths attribute to COVID that is still more than 100 thousand people than had died by that point last year. 
 
-![](images/weekly_all_cause_deaths.png)
+![](images/total_deaths_by_year.png)
