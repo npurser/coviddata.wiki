@@ -3,7 +3,7 @@ There was a an article published in the John Hopkins University Newsletter by Ge
 
 [This link](https://leadstories.com/hoax-alert/2020/11/fact-check-covid19-deaths-not-overblown-johns-hopkins-student-paper-not-censored.html) also has references to various other pieces of information including the note from the editor when they took the article offline 
 
-The fact checking article didn't really look in depth at the author's data itself to see if it supported the claims. The author has a [Youtube video](https://youtu.be/3TKJN61aflI) where she goes over much of the same data as the article and includes links to the CDC data she used for her analysis. I have pulled down the same data and will walk through her article to see what is true and what is deceiving.
+The fact checking article didn't really look in depth at the author's data itself to see if it supported the claims. The author has a [Youtube video](https://youtu.be/3TKJN61aflI) where she goes over much of the same data as the article and includes links to the CDC data she used for her analysis. I have pulled down the same data and will walk through her article to see what is true and what is misleading.
 
 # Personal Background
 I have no personal background in medicine or epidemiology or anything of the sort. I'm a programmer who has always been interested in data. I have been specifically interested in the All Cause mortality numbers (the Total Number of Deaths) throughout COVID-19 because it seems like the measure least likely to be affected by inaccuracies in how causes of death are attributed and I believe will ultimately be how the severity of the disease will be judged years down the road. I was interested in this article because she stated there hadn't been excess deaths which was contrary to what I'd seen elsewhere. She also included links to the data she was using, which was very helpful in reproducing her research.
@@ -124,7 +124,7 @@ The author has cherry-picked a handful of narrow data points that are true and u
 
 # Additional Information
 
-As part of my research I found that the CDC publishes a number of dashboards that show comparisons of deaths this year vs expected levels based on previous years. This include breaking it down by state, age, cause of death and various other factors. It is easy to play around and by drilling into specific states I was able to easily see how the numbers of excess deaths correlated with known COVID outbreaks (for example, New York in the spring, Florida and Texas in the summer).
+As part of my research I found that the CDC publishes a number of dashboards that show comparisons of deaths this year vs expected levels based on previous years. This includes breaking it down by state, age, cause of death and various other factors. It is easy to play around and by drilling into specific states I was able to easily see how the numbers of excess deaths correlated with known COVID outbreaks (for example, New York in the spring, Florida and Texas in the summer).
 
 You can view their dashboards here
 https://www.cdc.gov/nchs/nvss/vsrr/covid19/excess_deaths.htm
