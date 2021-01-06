@@ -1,5 +1,5 @@
 # Background
-There was a an article published in the John Hopkins University Newsletter by Genevieve Brand about COVID-19 deaths. The PDF of the article can be found [here](https://drive.google.com/file/d/1Md5h1_farrLKoBDZzJ56YGbDFVXZRqXT/view) 
+There was an article published in the John Hopkins University Newsletter by Genevieve Brand about COVID-19 deaths. The PDF of the article can be found [here](https://drive.google.com/file/d/1Md5h1_farrLKoBDZzJ56YGbDFVXZRqXT/view) 
 
 [This link](https://leadstories.com/hoax-alert/2020/11/fact-check-covid19-deaths-not-overblown-johns-hopkins-student-paper-not-censored.html) also has references to various other pieces of information including the note from the editor when they took the article offline 
 
